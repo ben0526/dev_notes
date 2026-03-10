@@ -1,0 +1,17 @@
+==============================
+Git Rescue Commands
+==============================
+
+還原某個檔案
+
+git checkout HEAD -- 檔案路徑
+
+
+回到最後一次 commit
+
+git reset --hard HEAD
+
+
+查看版本
+
+git log --oneline

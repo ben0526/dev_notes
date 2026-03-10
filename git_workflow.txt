@@ -1,0 +1,117 @@
+==============================
+Git Cheat Sheet
+==============================
+
+專案資料夾
+
+cd D:\DEV\bike_app
+
+
+==============================
+啟動專案
+==============================
+
+npm run dev
+
+http://localhost:5173/
+
+
+==============================
+查看 Git 狀態
+==============================
+
+git status
+
+用途：
+查看是否有修改的檔案
+
+
+==============================
+查看版本紀錄
+==============================
+
+git log --oneline
+
+
+==============================
+同步 GitHub 最新版本
+==============================
+
+git pull
+
+
+==============================
+完成一個功能後
+==============================
+
+git status
+git add .
+git commit -m "這次修改的內容"
+git push
+
+
+==============================
+常見 commit 範例
+==============================
+
+git commit -m "fix RideHistory scroll restore"
+
+git commit -m "update route highlight badge"
+
+git commit -m "improve RideSummary UI"
+
+
+==============================
+Git 狀態說明
+==============================
+
+working tree clean
+→ 沒有尚未 commit 的修改
+
+
+Everything up-to-date
+→ GitHub 已經是最新
+
+
+Your branch is up to date with 'origin/main'
+→ 本機與 GitHub 完全同步
+
+
+==============================
+快捷指令（可選）
+==============================
+
+建立：
+
+git config --global alias.acp "!git add . && git commit -m"
+
+使用：
+
+git acp "update RideHistory"
+git push
+
+
+==============================
+最推薦開發節奏
+==============================
+
+修改程式
+↓
+測試畫面
+↓
+git status
+git add .
+git commit -m "功能說明"
+git push
+
+==============================
+如果你有一天忘記某個指令，可以打
+==============================
+
+git help
+
+或
+
+git help status
+
+Git 會顯示說明。
